@@ -1,4 +1,3 @@
-# Item pick up
 Give a bundle to the companion bat by placing it in the bundle slot.
 
 When given a bundle the bat can pick up items from the ground and storing them in said bundle.
