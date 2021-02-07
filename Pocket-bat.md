@@ -1,5 +1,3 @@
-# Pocket bat
-
 When tamed the companion bat will be added to your inventory as an item, this item can be used to summon it later.
 
 When summoned the bat will give the player a special flute to recall it back.
