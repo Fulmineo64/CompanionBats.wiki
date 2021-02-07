@@ -1,1 +1,2 @@
-Welcome to the CompanionBats wiki!
+# Welcome to the CompanionBats wiki!
+
