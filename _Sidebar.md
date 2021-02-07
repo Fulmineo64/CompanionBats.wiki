@@ -2,8 +2,9 @@
 
 1. Basics
 * [[Taming]]
-* [[Pocket Bat | Pocket-Bat]]
-* [[Leveling System | Leveling-System]]
+* [[Pocket bat | Pocket-bat]]
+* [[Leveling system | Leveling-system]]
+* [[Item pick up | Item-pick-up]]
 
 2. Classes
-* [[Introduction to Classes | Introduction-to-Classes]]
+* [[Introduction to classes | Introduction-to-classes]]
