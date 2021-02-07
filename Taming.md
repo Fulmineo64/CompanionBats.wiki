@@ -1,5 +1,3 @@
-# Taming a bat
-
 Taming a bat is pretty straightforward and can be done in 3 steps:
 1.  Obtain some pumpkin pie.
 
