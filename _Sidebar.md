@@ -1,7 +1,7 @@
 [[Home]]
 
-[[Taming]]
+* [[Taming]]
 
-[[Pocket Bat | Pocket-Bat]]
+* [[Pocket Bat | Pocket-Bat]]
 
-[[Leveling System | Leveling-System]]
+* [[Leveling System | Leveling-System]]
