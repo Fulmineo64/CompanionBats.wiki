@@ -4,7 +4,7 @@ The companion bat initially starts weak, beginning at level 1, but gets stronger
 
 There are 20 available bat levels and each one increases its base stats a little.
 
-The main way that a companion bat can obtain experience is by attacking mobs.
+Companion bats can obtain experience by attacking mobs.
 
 *Image: Gui showing bat level and stats.*
 
