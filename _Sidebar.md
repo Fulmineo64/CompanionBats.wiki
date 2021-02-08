@@ -13,3 +13,8 @@
 
 3. Classes
 * [[Introduction to classes | Introduction-to-classes]]
+* [[Class levels | Class-levels]]
+* [[Class abilities | Class-abilities]]
+
+4. Extra
+* [[Commands | Commands]]
