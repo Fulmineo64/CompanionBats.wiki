@@ -1,4 +1,4 @@
-**The main way to obtain companion bat armors is by finding them in treasure chests.**
+**The main way to obtain the companion bat armors is by finding them in treasure chests.**
 
 But you can also craft them as we will see in this page.
 
@@ -21,7 +21,7 @@ Spirit Shards can be obtained by destroying other companion bat armors that you 
 ![Obtaining a Spirit Shard](https://github.com/Fulmineo64/CompanionBats/wiki/resources/obtaining_a_spirit_shard.png)
 
 ## Crafting an armor
-You've finally obtained your **Spirit Crystal**, now you're ready to crafing your new companion bat armor ... *right?*
+You've got your **Spirit Crystal** in hand, now you're ready to crafing your new companion bat armor ... *right?*
 
 Well ... *not yet*.
 
