@@ -6,10 +6,15 @@
 * [[Leveling system | Leveling-system]]
 
 2. Equipment
-* [[Bundle (Item pick up) | Item-pick-up]]
+* [[Bundle (Item pick up) | Bundle-(Item-pick-up)]]
 * [[Armors | Armors]]
 * [[Obtaining armors | Obtaining-armors]]
 * [[Crafing armors | Crafing-armors]]
 
 3. Classes
 * [[Introduction to classes | Introduction-to-classes]]
+* [[Class levels | Class-levels]]
+* [[Class abilities | Class-abilities]]
+
+4. Extra
+* [[Commands | Commands]]
