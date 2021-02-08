@@ -2,6 +2,10 @@ Companion bat armors cannot be crafted through normal means.
 
 You can find them in treasure chests scattered all across the Minecraft dimensions.
 
+*Image: Buried treasure chest containing a Looter Jacket*
+
+![Buried treasure chest containing a Looter Jacket](https://github.com/Fulmineo64/CompanionBats/wiki/resources/buried_treasure_chest.png)
+
 _**Spoiler**: Here's the complete list about where to find each armor piece_
 
 |        Armor         |           Chest           |
