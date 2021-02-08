@@ -44,4 +44,4 @@ A Vampiric Attire in Companion Bats for Minecraft 1.17+ requires:
 
 If you've gathered all the required ingredients for your companion bat armor, you can craft them with a Spirit Crystal into your desired armor!
 
-*The crafting recipies are shaped so they must be in the right order; the Spirit Crystal goes always in the middle.*
+*The crafting recipes are shaped so they must be in the right order; the Spirit Crystal goes always in the middle.*
