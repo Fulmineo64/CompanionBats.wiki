@@ -1,6 +1,6 @@
 There are, in total, 7 companion bat armors.
 
-![Hotbar with armors](https://github.com/Fulmineo64/CompanionBats/wiki/resouces/hotbar_with_armors.png)
+![Hotbar with armors](https://github.com/Fulmineo64/CompanionBats/wiki/resources/hotbar_with_armors.png)
 
 Each armor bestows the companion bat with a **class**; each class has unique levels, abilities and behaviours.
 
