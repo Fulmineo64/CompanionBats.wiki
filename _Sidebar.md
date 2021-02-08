@@ -8,6 +8,8 @@
 2. Equipment
 * [[Bundle (Item pick up) | Item-pick-up]]
 * [[Armors | Armors]]
+* [[Obtaining armors | Obtaining-armors]]
+* [[Crafing armors | Crafing-armors]]
 
 3. Classes
 * [[Introduction to classes | Introduction-to-classes]]
