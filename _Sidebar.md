@@ -4,7 +4,10 @@
 * [[Taming]]
 * [[Pocket bat | Pocket-bat]]
 * [[Leveling system | Leveling-system]]
-* [[Item pick up | Item-pick-up]]
 
-2. Classes
+2. Equipment
+* [[Bundle (Item pick up) | Item-pick-up]]
+* [[Armors | Armors]]
+
+3. Classes
 * [[Introduction to classes | Introduction-to-classes]]
