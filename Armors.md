@@ -4,8 +4,10 @@ There are, in total, 7 companion bat armors.
 
 Each armor bestows the companion bat with a **class**; each class has unique levels, abilities and behaviours.
 
-The companion bat can wear only one armor at a time.
+The companion bat can only wear one armor at a time.
 
 Each armor grants the bat a starting protection value of 10, which can be increased by class abilities.
 
-_**Spoiler**: see [[Obtaining armors | Obtaining-armors]] to view where to find each armor piece._
+**Companion bat armors can be found in treasure chest all over the minecraft dimensions.**
+
+_**Spoiler**: see [[Obtaining armors | Obtaining-armors]] to find out exactly where each armor piece can be found._
