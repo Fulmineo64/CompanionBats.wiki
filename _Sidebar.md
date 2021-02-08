@@ -6,7 +6,7 @@
 * [[Leveling system | Leveling-system]]
 
 2. Equipment
-* [[Bundle (Item pick up) | Item-pick-up]]
+* [[Bundle (Item pick up) | Bundle-(Item-pick-up)]]
 * [[Armors | Armors]]
 * [[Obtaining armors | Obtaining-armors]]
 * [[Crafing armors | Crafing-armors]]
