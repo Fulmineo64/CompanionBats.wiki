@@ -1,5 +1,7 @@
 In this page we will see in detail what abilities the Companion bat will obtain by levelling up in a specific class.
 
+*To see the details of each abilty please see [[Class abilities|Class-abilities]]*
+
 *Note: These values may change in the future* 
 
 ## Inferno
