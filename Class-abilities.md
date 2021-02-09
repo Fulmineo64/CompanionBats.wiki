@@ -14,9 +14,9 @@ In this page we will see each ability in detail.
 | LIFESTEAL        | Vampire           | Heals by 10% of the damage dealt per level                                                              |
 | INCREASED_ARMOR  | Knight, Vampire   | Increases the protection value of the armor by 2 per level                                              |
 | BLOCK_ATTACK     | Knight, Duelist   | Has a 10% chance per level to block an incoming attack, if the attack is blockable (eg. by a shield)    |
-| COUNTER_ATTACK   | Duelist           | When an attack is blocked will reflect 25% of the damage per level to the attacker, if in range         |
+| COUNTER_ATTACK   | Duelist           | When an attack is blocked the bat will reflect 25% of the damage per level to the attacker, if in range |
 | COMBO_ATTACK     | Duelist           | The bat will receive a positive effect based on ability level and current number of consecutive attacks |
-| EFFECT_POTION    | Alchemist         | Can buff owner with different potions based on level: 1 - Speed, 2 - Night vision 4 - Regeneration      |
+| EFFECT_POTION    | Alchemist         | Can buff the owner with different potions based on level: 1 - Speed, 2 - Night vision 4 - Regeneration  |
 | EMERGENCY_POTION | Alchemist         | Can support the owner when in great danger: 1 - Strong healing, 1 and EFFECT_POTION 3 - Fire resistance |
 | CANNOT_ATTACK    | Looter, Alchemist | The companion bat can no longer attack directly, gains passive exp and tries to avoid mobs              |
 | INCREASED_SPEED  | Looter, Alchemist | Increases the movement speed by 15% per level                                                           |
