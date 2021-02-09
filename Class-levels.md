@@ -1,4 +1,4 @@
-In this page we will see in detail what abilities the Companion bat will obtain by levelling up in a specific class.
+In this page we will see in detail which abilities the Companion bat will obtain by levelling up in a specific class.
 
 *You can find an introduction to Class levels and Global levels here: [[Introduction to classes|Introduction-to-classes]].*
 
