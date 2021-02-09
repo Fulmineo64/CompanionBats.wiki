@@ -1,6 +1,6 @@
 # Welcome to the CompanionBats wiki!
 
-Hello and welcome to the Companion Bats's wiki.
+Hello and welcome to the Companion Bats' wiki.
 
 Here you will learn everything you need to know about the Companion Bat.
 
