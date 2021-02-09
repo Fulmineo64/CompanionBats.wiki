@@ -1,4 +1,4 @@
-*If you are looking for information about the class levels [click here](https://github.com/Fulmineo64/CompanionBats/wiki/Class-Levels).*
+*If you are looking for information about the class levels [[click here|Introduction-to-classes]].*
 
 The companion bat initially starts weak, beginning at level 1, but gets stronger by leveling up.
 
