@@ -8,6 +8,10 @@ Classes have levels too and each class has its own exp.
 
 ![Gui showing the current class and its exp](https://github.com/Fulmineo64/CompanionBats/wiki/resources/bat_gui_class.png)
 
-Once the Companion bat reaches max level in a class, it will gain a permanent ability from that class.
+Once the Companion bat reaches max level in a class, it will obtain a special level known as a Global level.
+
+The Global level grants the Companion bat a permanent ability from the maxed out class.
+
+This special ability will be active whenever the bat is not wearing the maxed out class armor.
 
 *See [[class levels | Class-levels]] to know more!*
