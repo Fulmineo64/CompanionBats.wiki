@@ -1,10 +1,10 @@
 In this page we will see in detail what abilities the Companion bat will obtain by levelling up in a specific class.
 
-*You can find an introduction to Class levels and Global levels [[here|Introduction-to-classes]]*
+*You can find an introduction to Class levels and Global levels here: [[Introduction to classes|Introduction-to-classes]].*
 
-*To see the details of each abilty please visit [[Class abilities|Class-abilities]]*
+*To see the details of each abilty please visit [[Class abilities|Class-abilities]].*
 
-*Note: These values may change in the future* 
+*Note: These values may change in the future.* 
 
 ## Inferno
 | Level   | Class exp required | Ability          | Ability value |
