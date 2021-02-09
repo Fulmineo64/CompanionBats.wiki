@@ -18,6 +18,6 @@ Each armor changes the appearance of the companion bat.
 
 ## Where to find
 
-Companion bat armors can be found in treasure chest all over the minecraft dimensions.
+Companion bat armors can be found in treasure chests all over the minecraft dimensions.
 
 _**Spoiler**: see [[Obtaining armors | Obtaining-armors]] to know exactly where to find each armor piece._
