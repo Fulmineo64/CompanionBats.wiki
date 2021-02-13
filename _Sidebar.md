@@ -3,7 +3,7 @@
 1. Basics
 * [[Taming]]
 * [[Pocket bat | Pocket-bat]]
-* [[Leveling system | Leveling-system]]
+* [[Leveling system and Gui | Leveling-system-and-Gui]]
 
 2. Equipment
 * [[Bundle (Item pick up) | Bundle-(Item-pick-up)]]
