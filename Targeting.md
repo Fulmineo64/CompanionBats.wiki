@@ -2,9 +2,11 @@ Here we will learn about which creatures can the Companion Bat attack and how th
 
 ### Targets
 
-Targets can be any creature that can be attacked by the owner, except Creepers and other tamed pets of the owner.
+Targets can be any creature that can be attacked by the owner, excluding Creepers and other tamed pets of the owner.
 
-When a target is selected the Companion Bat will not change target, unless the selected one flees out of follow range.
+Once a target is selected the Companion Bat will no longer accept new targets.
+
+The targeting selection will remain locked until the current target is defeated or flees far away.
 
 ### Protect the owner!
 
@@ -14,9 +16,9 @@ So every hostile creature that the owner is attacking or that is getting attacke
 
 ### Ranged weapons
 
-The Companion Bat will also target enemies that get hit by a ranged attack lauched by the owner.
+The Companion Bat will also target enemies that get hit by a ranged attack lauched by its owner.
 
-This makes it very easy to specify the target while attacking.
+This makes it very easy to specify the target while maintaining a distance.
 
 ### Bat flute
 
