@@ -4,7 +4,7 @@ It's important to take a break from time to time, bats can do that with roosting
 
 A Companion Bat can go into Roosting mode by standing still for about 30 seconds.
 
-Roosting mode cannot be interrupted, if not by leaving the Companion Bat too far behind.
+Roosting mode cannot be interrupted, if not by leaving the Companion Bat too far behind or by recalling it.
 
 ### Perks
 
