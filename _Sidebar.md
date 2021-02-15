@@ -4,6 +4,7 @@
 * [[Taming]]
 * [[Pocket bat | Pocket-bat]]
 * [[Leveling system and Gui | Leveling-system-and-Gui]]
+* [[Roosting]]
 
 2. Equipment
 * [[Bundle (Item pick up) | Bundle-(Item-pick-up)]]
