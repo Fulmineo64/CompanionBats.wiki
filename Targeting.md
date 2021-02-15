@@ -19,15 +19,3 @@ So every hostile creature that the owner is attacking or that is getting attacke
 The Companion Bat will also target enemies that get hit by a ranged attack lauched by its owner.
 
 This makes it very easy to specify the target while maintaining a distance.
-
-### Bat flute
-
-The Bat Flute can also be used to select targets.
-
-Using it while sneaking will select the creature targeted by the crosshair.
-
-This selection can reach up to 12 blocks.
-
-If an enemy is hit by the selection it will be briefly highlighted and it will be marked for attack by the Companion bat.
-
-This action has a cooldown of one second.
