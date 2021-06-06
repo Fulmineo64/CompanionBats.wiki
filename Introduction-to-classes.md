@@ -14,4 +14,4 @@ The Global level grants the Companion bat a permanent ability from the maxed out
 
 This special ability will be active whenever the bat is not wearing the maxed out class armor.
 
-*See [[class levels | Class-levels]] to know more!*
+*Visit [[class levels | Class-levels]] to see in detail which abilities can be obtained by class levels!*

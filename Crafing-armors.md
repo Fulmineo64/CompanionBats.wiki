@@ -1,4 +1,4 @@
-**The main way to obtain the companion bat armors is by finding them in treasure chests.**
+**As stated in [[Obtaining armors|Obtaining-armors]] the main way to obtain the companion bat armors is by finding them in treasure chests.**
 
 But you can also craft them as we will see in this page.
 
